@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tamagotch", "Tamagotch.csproj", "{923584CD-4062-47FD-8BD3-13B4E2CA136B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{923584CD-4062-47FD-8BD3-13B4E2CA136B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{923584CD-4062-47FD-8BD3-13B4E2CA136B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{923584CD-4062-47FD-8BD3-13B4E2CA136B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{923584CD-4062-47FD-8BD3-13B4E2CA136B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DBB5358-E444-4F3A-9260-D83ABC02F69F}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "b+F/VK0xx2HyQh0pxDKXE13W/OqO7jn1TU8bzg//Jkmdfi2H+rLdmbVzl0wrSaJooOQMVC+ZmRrsmZ7G6mvX8Q==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\wierz\\Desktop\\Tamagotchi\\Tamagotch\\Tamagotch.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\wierz\\.nuget\\packages\\spectre.console\\0.54.0\\spectre.console.0.54.0.nupkg.sha512"
+  ],
+  "logs": []
+}
